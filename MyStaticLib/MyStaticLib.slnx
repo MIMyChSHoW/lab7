@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="MyStaticLib/MyStaticLib.vcxproj" Id="1953ec7d-d8f7-430f-bd39-1416db136f42" />
+</Solution>
