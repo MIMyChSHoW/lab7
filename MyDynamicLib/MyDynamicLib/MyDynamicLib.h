@@ -1,9 +1,4 @@
 #pragma once
 
-#ifdef MYDYNAMICLIB_EXPORTS
-#define MYDYNAMICLIB_API __declspec(dllexport)
-#else
-#define MYDYNAMICLIB_API __declspec(dllimport)
-#endif
+__declspec(dllexport) void hello();
 
-MYDYNAMICLIB_API void hello();

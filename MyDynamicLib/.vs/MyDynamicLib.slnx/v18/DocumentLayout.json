@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\Lab7\\MyDynamicLib\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{D90139A5-A4D5-41EE-B862-7A27FB68F9E2}|MyDynamicLib\\MyDynamicLib.vcxproj|C:\\Users\\User\\source\\repos\\Lab7\\MyDynamicLib\\MyDynamicLib\\MyDynamicLib.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{D90139A5-A4D5-41EE-B862-7A27FB68F9E2}|MyDynamicLib\\MyDynamicLib.vcxproj|solutionrelative:MyDynamicLib\\MyDynamicLib.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{D90139A5-A4D5-41EE-B862-7A27FB68F9E2}|MyDynamicLib\\MyDynamicLib.vcxproj|C:\\Users\\User\\source\\repos\\Lab7\\MyDynamicLib\\MyDynamicLib\\MyDynamicLib.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{D90139A5-A4D5-41EE-B862-7A27FB68F9E2}|MyDynamicLib\\MyDynamicLib.vcxproj|solutionrelative:MyDynamicLib\\MyDynamicLib.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D90139A5-A4D5-41EE-B862-7A27FB68F9E2}|MyDynamicLib\\MyDynamicLib.vcxproj|C:\\Users\\User\\source\\repos\\Lab7\\MyDynamicLib\\MyDynamicLib\\MyDynamicLib.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D90139A5-A4D5-41EE-B862-7A27FB68F9E2}|MyDynamicLib\\MyDynamicLib.vcxproj|solutionrelative:MyDynamicLib\\MyDynamicLib.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,30 +18,30 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "MyDynamicLib.h",
               "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Lab7\\MyDynamicLib\\MyDynamicLib\\MyDynamicLib.h",
               "RelativeDocumentMoniker": "MyDynamicLib\\MyDynamicLib.h",
               "ToolTip": "C:\\Users\\User\\source\\repos\\Lab7\\MyDynamicLib\\MyDynamicLib\\MyDynamicLib.h",
               "RelativeToolTip": "MyDynamicLib\\MyDynamicLib.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAeAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2025-12-15T14:05:56.816Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "MyDynamicLib.cpp",
               "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Lab7\\MyDynamicLib\\MyDynamicLib\\MyDynamicLib.cpp",
               "RelativeDocumentMoniker": "MyDynamicLib\\MyDynamicLib.cpp",
               "ToolTip": "C:\\Users\\User\\source\\repos\\Lab7\\MyDynamicLib\\MyDynamicLib\\MyDynamicLib.cpp",
               "RelativeToolTip": "MyDynamicLib\\MyDynamicLib.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAATAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAACAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2025-12-15T13:52:58.75Z",
               "EditorCaption": ""
