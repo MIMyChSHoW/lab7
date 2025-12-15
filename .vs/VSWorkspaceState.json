@@ -1,0 +1,12 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\MyApp",
+    "\\MyApp\\MyApp",
+    "\\MyApp\\MyApp\\x64",
+    "\\MyApp\\x64",
+    "\\MyStaticLib"
+  ],
+  "SelectedNode": "\\MyApp\\MyApp",
+  "PreviewInSolutionExplorer": false
+}

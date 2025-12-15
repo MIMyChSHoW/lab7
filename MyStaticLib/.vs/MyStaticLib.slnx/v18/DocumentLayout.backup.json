@@ -1,18 +1,14 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\MyStaticLib\\",
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\Lab7\\MyStaticLib\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1953EC7D-D8F7-430F-BD39-1416DB136F42}|MyStaticLib\\MyStaticLib.vcxproj|C:\\Users\\User\\source\\repos\\MyStaticLib\\MyStaticLib\\MyStaticLib.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "AbsoluteMoniker": "D:0:0:{1953EC7D-D8F7-430F-BD39-1416DB136F42}|MyStaticLib\\MyStaticLib.vcxproj|C:\\Users\\User\\source\\repos\\Lab7\\MyStaticLib\\MyStaticLib\\MyStaticLib.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{1953EC7D-D8F7-430F-BD39-1416DB136F42}|MyStaticLib\\MyStaticLib.vcxproj|solutionrelative:MyStaticLib\\MyStaticLib.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1953EC7D-D8F7-430F-BD39-1416DB136F42}|MyStaticLib\\MyStaticLib.vcxproj|C:\\Users\\User\\source\\repos\\MyStaticLib\\MyStaticLib\\MyStaticLib.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "AbsoluteMoniker": "D:0:0:{1953EC7D-D8F7-430F-BD39-1416DB136F42}|MyStaticLib\\MyStaticLib.vcxproj|C:\\Users\\User\\source\\repos\\Lab7\\MyStaticLib\\MyStaticLib\\MyStaticLib.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{1953EC7D-D8F7-430F-BD39-1416DB136F42}|MyStaticLib\\MyStaticLib.vcxproj|solutionrelative:MyStaticLib\\MyStaticLib.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1953EC7D-D8F7-430F-BD39-1416DB136F42}|MyStaticLib\\MyStaticLib.vcxproj|C:\\Users\\User\\source\\repos\\MyStaticLib\\MyStaticLib\\pch.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{1953EC7D-D8F7-430F-BD39-1416DB136F42}|MyStaticLib\\MyStaticLib.vcxproj|solutionrelative:MyStaticLib\\pch.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,45 +18,32 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "MyStaticLib.h",
-              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\MyStaticLib\\MyStaticLib\\MyStaticLib.h",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Lab7\\MyStaticLib\\MyStaticLib\\MyStaticLib.h",
               "RelativeDocumentMoniker": "MyStaticLib\\MyStaticLib.h",
-              "ToolTip": "C:\\Users\\User\\source\\repos\\MyStaticLib\\MyStaticLib\\MyStaticLib.h",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Lab7\\MyStaticLib\\MyStaticLib\\MyStaticLib.h",
               "RelativeToolTip": "MyStaticLib\\MyStaticLib.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAowDoAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2025-12-15T13:34:57.076Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "pch.h",
-              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\MyStaticLib\\MyStaticLib\\pch.h",
-              "RelativeDocumentMoniker": "MyStaticLib\\pch.h",
-              "ToolTip": "C:\\Users\\User\\source\\repos\\MyStaticLib\\MyStaticLib\\pch.h",
-              "RelativeToolTip": "MyStaticLib\\pch.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2025-12-15T13:34:01.056Z",
+              "WhenOpened": "2025-12-15T14:42:57.894Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "MyStaticLib.cpp",
-              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\MyStaticLib\\MyStaticLib\\MyStaticLib.cpp",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Lab7\\MyStaticLib\\MyStaticLib\\MyStaticLib.cpp",
               "RelativeDocumentMoniker": "MyStaticLib\\MyStaticLib.cpp",
-              "ToolTip": "C:\\Users\\User\\source\\repos\\MyStaticLib\\MyStaticLib\\MyStaticLib.cpp",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Lab7\\MyStaticLib\\MyStaticLib\\MyStaticLib.cpp",
               "RelativeToolTip": "MyStaticLib\\MyStaticLib.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2025-12-15T13:24:29.986Z",
+              "WhenOpened": "2025-12-15T14:42:20.122Z",
               "EditorCaption": ""
             }
           ]

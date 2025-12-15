@@ -1,9 +1,9 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\MyApp\\",
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\Lab7\\MyApp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{6E15C1CB-D9DB-48F7-981E-20D33D47C503}|MyApp\\MyApp.vcxproj|C:\\Users\\User\\source\\repos\\MyApp\\MyApp\\MyApp.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "AbsoluteMoniker": "D:0:0:{6E15C1CB-D9DB-48F7-981E-20D33D47C503}|MyApp\\MyApp.vcxproj|C:\\Users\\User\\source\\repos\\Lab7\\MyApp\\MyApp\\MyApp.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{6E15C1CB-D9DB-48F7-981E-20D33D47C503}|MyApp\\MyApp.vcxproj|solutionrelative:MyApp\\MyApp.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
@@ -20,11 +20,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "MyApp.cpp",
-              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\MyApp\\MyApp\\MyApp.cpp",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Lab7\\MyApp\\MyApp\\MyApp.cpp",
               "RelativeDocumentMoniker": "MyApp\\MyApp.cpp",
-              "ToolTip": "C:\\Users\\User\\source\\repos\\MyApp\\MyApp\\MyApp.cpp",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Lab7\\MyApp\\MyApp\\MyApp.cpp",
               "RelativeToolTip": "MyApp\\MyApp.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAtwAsAAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2025-12-15T13:27:03.047Z",
               "EditorCaption": ""

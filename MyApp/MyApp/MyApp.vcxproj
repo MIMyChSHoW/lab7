@@ -105,13 +105,13 @@
       <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <LanguageStandard>stdcpp20</LanguageStandard>
-      <AdditionalIncludeDirectories>C:\Users\User\source\repos\MyStaticLib\MyStaticLib;C:\Users\User\source\repos\MyDynamicLib\MyDynamicLib;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Users\User\source\repos\Lab7\MyStaticLib\MyStaticLib;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
       <GenerateDebugInformation>true</GenerateDebugInformation>
-      <AdditionalLibraryDirectories>C:\Users\User\source\repos\MyDynamicLib\x64\Debug\</AdditionalLibraryDirectories>
-      <AdditionalDependencies>C:\Users\User\source\repos\MyDynamicLib\x64\Debug\MyDynamicLib.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>C:\Users\User\source\repos\Lab7\MyStaticLib\x64\Debug</AdditionalLibraryDirectories>
+      <AdditionalDependencies>C:\Users\User\source\repos\Lab7\MyStaticLib\x64\Debug\MyStaticLib.lib</AdditionalDependencies>
     </Link>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
