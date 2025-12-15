@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="MyDynamicLib/MyDynamicLib.vcxproj" />
+  <Project Path="MyDynamicLib/MyDynamicLib.vcxproj" Id="d90139a5-a4d5-41ee-b862-7a27fb68f9e2" />
 </Solution>
