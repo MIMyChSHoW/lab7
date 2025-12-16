@@ -1,26 +1,19 @@
 ﻿
 #include <iostream>
-#include "MyStaticLib.h"
-//#include "MyDynamicLib.h"
+#include "MyDynamicLib.h"
 
 
 int main()
 {
     Complex a(1, 2);
-    Complex b(2, 3);
-
-    std::cout << a; std::cout << b << std::endl;
-
+    Complex b(2, 4);
 
     Complex c = a + b;
-    std::cout << "\na + b: " << std::endl;
-    std::cout << c << std::endl;
+    c.print();
     c = a - b;
-    std::cout << "\na - b: " << std::endl;
-    std::cout << c << std::endl;
+    c.print();
     c = a * b;
-    std::cout << "\na * b: " << std::endl;
-    std::cout << c << std::endl;
+    c.print();
 
     return 0;
 }

@@ -105,12 +105,12 @@
       <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <LanguageStandard>stdcpp20</LanguageStandard>
-      <AdditionalIncludeDirectories>C:\Users\User\source\repos\Lab7\MyStaticLib\MyStaticLib;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Users\User\source\repos\Lab7\MyDynamicLib\MyDynamicLib;C:\Users\User\source\repos\Lab7\MyStaticLib\MyStaticLib;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
       <GenerateDebugInformation>true</GenerateDebugInformation>
-      <AdditionalLibraryDirectories>C:\Users\User\source\repos\Lab7\MyStaticLib\x64\Debug</AdditionalLibraryDirectories>
+      <AdditionalLibraryDirectories>C:\Users\User\source\repos\Lab7\MyDynamicLib\x64\Debug;C:\Users\User\source\repos\Lab7\MyStaticLib\x64\Debug</AdditionalLibraryDirectories>
       <AdditionalDependencies>C:\Users\User\source\repos\Lab7\MyStaticLib\x64\Debug\MyStaticLib.lib</AdditionalDependencies>
     </Link>
   </ItemDefinitionGroup>

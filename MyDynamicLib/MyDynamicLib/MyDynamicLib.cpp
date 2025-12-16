@@ -1,8 +1,11 @@
 #include "pch.h"
 #include "MyDynamicLib.h"
-//#include "MyStaticLib.h"
-#include <iostream>
 
 void hello() {
 	std::cout << "Hello" << std::endl;
+}
+
+std::ostream& operator<<(std::ostream& out, Complex& c) {
+	c.print();
+	return out;
 }
