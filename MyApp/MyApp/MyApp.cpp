@@ -1,14 +1,16 @@
 ﻿
 #include <iostream>
 #include "MyDynamicLib.h"
+#include "MyStaticLib.h"
 
+//using namespace MathLib;
 
 int main()
 {
-    Complex a(1, 2);
-    Complex b(2, 4);
+    MathLib::Complex a(1, 2);
+    MathLib::Complex b(2, 4);
 
-    Complex c = a + b;
+    MathLib::Complex c = a + b;
     c.print();
     c = a - b;
     c.print();

@@ -1,11 +1,10 @@
-﻿  dllmain.cpp
-C:\Users\User\source\repos\Lab7\MyDynamicLib\MyDynamicLib\MyDynamicLib.h(6,29): warning C4091: __declspec(dllexport): пропускается слева от "Complex", когда ни одна переменная не объявлена
-  (compiling source file '/dllmain.cpp')
-  
-  MyDynamicLib.cpp
-C:\Users\User\source\repos\Lab7\MyDynamicLib\MyDynamicLib\MyDynamicLib.h(6,29): warning C4091: __declspec(dllexport): пропускается слева от "Complex", когда ни одна переменная не объявлена
+﻿  MyDynamicLib.cpp
+C:\Users\User\source\repos\Lab7\MyDynamicLib\MyDynamicLib\MyDynamicLib.h(10,30): warning C4091: __declspec(dllexport): пропускается слева от "MathLib::Complex", когда ни одна переменная не объявлена
   (compiling source file '/MyDynamicLib.cpp')
   
+  dllmain.cpp
+C:\Users\User\source\repos\Lab7\MyDynamicLib\MyDynamicLib\MyDynamicLib.h(10,30): warning C4091: __declspec(dllexport): пропускается слева от "MathLib::Complex", когда ни одна переменная не объявлена
+  (compiling source file '/dllmain.cpp')
+  
   Создание кода...
-     Создается библиотека C:\Users\User\source\repos\Lab7\MyDynamicLib\x64\Debug\MyDynamicLib.lib и объект C:\Users\User\source\repos\Lab7\MyDynamicLib\x64\Debug\MyDynamicLib.exp
   MyDynamicLib.vcxproj -> C:\Users\User\source\repos\Lab7\MyDynamicLib\x64\Debug\MyDynamicLib.dll
